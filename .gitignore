@@ -2,7 +2,6 @@
 *.pt
 
 # Training outputs
-runs/
 
 # Images
 *.png
