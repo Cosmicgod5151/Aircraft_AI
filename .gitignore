@@ -1,0 +1,13 @@
+# Model weights
+*.pt
+
+# Training outputs
+runs/
+
+# Images
+*.png
+*.jpg
+
+# Python cache
+__pycache__/
+*.pyc
